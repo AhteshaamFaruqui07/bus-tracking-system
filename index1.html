@@ -124,7 +124,7 @@
             transition:all 0.3s ease;cursor:pointer;">
 
     <span style="font-size:18px;">👤</span>
-    <span>Logged in</span>
+    <span>Logged in successfully</span>
 </div>
 
           <!-- Hamburger -->
@@ -250,7 +250,7 @@
   <!-- FOOTER -->
   <footer>© <span id="year"></span> BusTrack | Real-Time Bus Tracking & Booking</footer>
 
-  <script>
+  <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1">
     document.getElementById('year').textContent = new Date().getFullYear();
     function toggleMenu(){
       const menu=document.getElementById("mobileMenu");
@@ -265,6 +265,8 @@
         border:none;border-radius:6px;background:#b30000;color:white;cursor:pointer;">
         Logout
       </button>`;
+
+      
   }
 
   function logout() {
@@ -273,6 +275,15 @@
   }
     }
   </script>
+
+  <df-messenger
+  chat-icon="https:&#x2F;&#x2F;postimg.cc&#x2F;TK9Kn0m6"
+  intent="WELCOME"
+  chat-title="Ahfaz"
+  agent-id="55f40dc4-36ca-4a18-aff0-e212b70b756e"
+  language-code="en"
+></df-messenger> 
+
 
 </body>
 </html>
